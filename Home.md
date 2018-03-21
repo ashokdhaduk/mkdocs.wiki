@@ -1,1 +1,0 @@
-Usage :1st_place_medal:  Create document for plugin & publish as HTML files using mkdocs.
