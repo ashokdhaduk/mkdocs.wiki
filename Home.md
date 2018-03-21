@@ -1,0 +1,1 @@
+Create document for plugin & publish as HTML files using mkdocs.
